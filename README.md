@@ -12,7 +12,7 @@ You share what you have (a resume, your profile text, GitHub, photos, a banner y
 
 ## Three people, three sites
 
-**[See all three live](https://swapnil-salunke.github.io/ProtfolioBuilder/)**
+**[See all three live](https://swapnil-salunke.github.io/PortfolioBuilder/)**
 
 Each was built from one profile file by the same kit. **All three people, and everything about them, are fictional.** The initials stand in for a photo.
 
@@ -22,7 +22,7 @@ Warm and calm. A centred hero with gentle rings, serif type and a light theme. L
 
 ![Top of the pastry chef sample site](docs/screenshots/pastry-chef.png)
 
-[Open live](https://swapnil-salunke.github.io/ProtfolioBuilder/examples/pastry-chef/) · [Built page](examples/pastry-chef/index.html) · [Profile that made it](portfolio-builder/assets/examples/pastry-chef.json)
+[Open live](https://swapnil-salunke.github.io/PortfolioBuilder/examples/pastry-chef/) · [Built page](examples/pastry-chef/index.html) · [Profile that made it](portfolio-builder/assets/examples/pastry-chef.json)
 
 ### User researcher
 
@@ -30,7 +30,7 @@ How they think. A large headline over flowing waves, with no photo area. Worked 
 
 ![Top of the user researcher sample site](docs/screenshots/user-researcher.png)
 
-[Open live](https://swapnil-salunke.github.io/ProtfolioBuilder/examples/user-researcher/) · [Built page](examples/user-researcher/index.html) · [Profile that made it](portfolio-builder/assets/examples/user-researcher.json)
+[Open live](https://swapnil-salunke.github.io/PortfolioBuilder/examples/user-researcher/) · [Built page](examples/user-researcher/index.html) · [Profile that made it](portfolio-builder/assets/examples/user-researcher.json)
 
 ### Backend engineer
 
@@ -38,18 +38,18 @@ Lively and technical. A dark theme with particles and sharp corners. Results fir
 
 ![Top of the backend engineer sample site](docs/screenshots/backend-engineer.png)
 
-[Open live](https://swapnil-salunke.github.io/ProtfolioBuilder/examples/backend-engineer/) · [Built page](examples/backend-engineer/index.html) · [Profile that made it](portfolio-builder/assets/examples/backend-engineer.json)
+[Open live](https://swapnil-salunke.github.io/PortfolioBuilder/examples/backend-engineer/) · [Built page](examples/backend-engineer/index.html) · [Profile that made it](portfolio-builder/assets/examples/backend-engineer.json)
 
 ## Get started
 
 ### Claude Code
 
 ```bash
-git clone https://github.com/swapnil-salunke/ProtfolioBuilder.git
+git clone https://github.com/swapnil-salunke/PortfolioBuilder.git
 ```
 
 ```bash
-mkdir -p ~/.claude/skills && cp -R ProtfolioBuilder/portfolio-builder ~/.claude/skills/
+mkdir -p ~/.claude/skills && cp -R PortfolioBuilder/portfolio-builder ~/.claude/skills/
 ```
 
 Start a new session in an empty folder and ask, for example:
