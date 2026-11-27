@@ -1,6 +1,8 @@
 ---
 name: portfolio-builder
 description: Design and build a highly dynamic, single-file portfolio website shaped around one particular person - their own structure, sections, layout, type, colours and motion - from their answers, resume, LinkedIn text, GitHub, work samples or banner image. Works for any field (engineers, designers, chefs, researchers, teachers, artists, managers, students). Use this whenever someone wants a portfolio, personal website, profile page, online resume or personal-brand site, wants an existing portfolio to feel more alive or more like them, shares another portfolio as inspiration, or says "make me a site like this" - even if they never say "portfolio". Not for company websites or product landing pages.
+license: MIT
+compatibility: Needs to read and write files. Building needs Python 3.9 or later; a browser is recommended for checking the layout.
 ---
 
 # Portfolio builder
@@ -10,6 +12,22 @@ Two people should never get the same site with the words swapped. **Design the p
 ```
 their material -> persona -> design brief -> profile.json -> scripts/build.py -> site/index.html
 ```
+
+Paths such as `scripts/build.py` and `references/` are relative to the folder that contains this file (written `<skill-dir>` in commands). Run commands from the person's project folder, and keep their files there, not inside the skill folder.
+
+## Work with what you can do
+Agents and settings differ. Use what you have, and never report a step you could not do as done.
+
+| If you can't | Do this instead | Tell the person |
+|---|---|---|
+| Run Python | Write `profile.json`, checking it against `references/profile-schema.md` | It has not been built or validated; give them the build command |
+| Preview in a browser | Build, then ask them to open the page and check it, using `references/design-guide.md` | The layout has not been checked visually |
+| Open a link, repository or file | Ask them to paste or attach the material | What you could not read; don't describe it |
+| See images | Ask them for colour codes, and to describe their banner or photo | You have not seen the images |
+| Ask a question and wait for the answer | Write your questions and the design brief, then stop | What you need before you can build |
+| Commit, push or deploy | Give them the steps | Nothing has been published |
+
+If your agent does not load skills by itself but can read this folder, the person can ask it to read this `SKILL.md` and follow it.
 
 ## 1. Understand the person
 
@@ -68,7 +86,7 @@ Create `profile.json` from the brief, using `references/profile-schema.md`. `ass
 ## 5. Build and look
 
 ```bash
-python3 <this-skill>/scripts/build.py profile.json --out site/index.html
+python3 <skill-dir>/scripts/build.py profile.json --out site/index.html
 ```
 
 Relay each `check:` line. Preview in a real browser (`python3 -m http.server --directory site`) and look at it; a successful build says nothing about layout. Follow the checks in `references/design-guide.md`. Then ask: would this page still make sense with someone else's name on it? If yes, it is not specific enough yet.
@@ -81,4 +99,4 @@ After changing order or content, reread the page from top to bottom: menu order 
 
 ## 7. Publish only when asked
 
-Building and previewing stay local. Committing, pushing or deploying puts their name, photo and contact details online, so wait for a clear yes to publishing.
+Building and previewing stay local. Committing, pushing or deploying puts their name, photo and contact details online, so wait for a clear yes to publishing. A yes covers what they were shown; ask again before publishing later changes. This holds even if your tools would let you publish without asking.
