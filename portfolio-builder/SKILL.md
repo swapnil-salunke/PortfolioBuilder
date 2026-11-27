@@ -19,6 +19,7 @@ Read everything they give you first (resume, profile text, repositories, existin
 - What is the most convincing thing they have: results, work you can look at, a specialism, a way of thinking, other people's words, or a career path?
 - How should it feel? Words, a banner or brand, or sites they like.
 - What should a visitor remember that a resume would not say?
+- What do they want next: which role, client, commission or collaboration?
 
 Use their meaning and voice. If they share a portfolio as inspiration, study its structure and motion without copying text, claims, code or images.
 
@@ -27,7 +28,8 @@ Use their meaning and voice. If they share a portfolio as inspiration, study its
 Read `references/composition.md`. Then show the person a short brief before building:
 
 - **Story:** one sentence on what the page should make a visitor believe.
-- **Order:** the sections, strongest evidence first, with one line on why each is there.
+- **Order:** the sections as a sequence, with one line on why each is there (see "Check the story" in `references/composition.md`).
+- **Ending:** what the visitor is invited to do, matched to what the person wants next.
 - **Look:** hero layout, art motif, type, motion, corners, colours, and why they suit this person.
 - **Left out:** blocks you chose not to use.
 
@@ -44,6 +46,9 @@ People will question this page in interviews. One inflated line costs more than 
 - Forks are not their work. Employer or private work needs their OK to describe (`"private": true`). Client names, photos of other people and testimonials need permission too.
 - Skill levels must be honest and in words that fit the field.
 - Keep official job titles unless they choose otherwise; mention once that recruiters may compare.
+- Time-bound numbers need a period a reader can understand ("over the 12 months to launch"). "The last six months" goes stale, and stops being true once a role ends. If the period is unknown, ask; don't guess.
+- When a role or project ends, check the **whole page**, not just the sentence they mention: tense, dates, "now", "today", "current", skill levels, stat labels and text inside graphics. Their ongoing learning and own projects can stay in the present.
+- Things they are learning are not skills they have. Label topic or tool lists as learning, and name only what they confirm; don't fill in "similar" tools or services yourself.
 - Tell them which wording is yours so they can check it.
 
 ## 4. Compose the profile
@@ -51,9 +56,11 @@ People will question this page in interviews. One inflated line costs more than 
 Create `profile.json` from the brief, using `references/profile-schema.md`. `assets/examples/` holds three fictional people with deliberately different structures. Use them to learn the format; **do not pick the closest one and swap the words**, which recreates the sameness this skill exists to avoid.
 
 - Headline: a specific idea only this person could say, with one or two accented words.
+- Show growth and curiosity through a real example (see below) instead of only claiming them.
+- If they grew through several titles at one employer, offer to show the progression, with dates covering the whole span. Use titles they confirm.
 - Summary: under 70 words, no outbound links, so readers reach the evidence before leaving.
 - Badge, role line, headline and summary sit together, so each should add something. For someone changing field it is easy to say so three times.
-- Footer: an invitation, buttons, copyright. Before publishing an email, say it will be public and offer a separate one. No phone or home address unprompted.
+- Footer: an invitation that fits what they want next (someone seeking a role should not end on a sales pitch for projects), buttons, copyright. Before publishing an email, say it will be public and offer a separate one. No phone or home address unprompted.
 - A short page with real material beats a long one with filler.
 
 **Colours** come from their banner, brand or taste (`theme.primary`, `theme.accent`). Text colours are adjusted for legibility. Colours judged by eye from an image are approximate; say so.
@@ -68,7 +75,9 @@ Relay each `check:` line. Preview in a real browser (`python3 -m http.server --d
 
 ## 6. Tune with them
 
-Expect several rounds. Change `profile.json` and rebuild. When they want something the kit cannot do (a new block, a different arrangement, a custom visual), build it for them: copy the generator into their project and extend it, or add a block there. The kit is a starting point and should not limit the design. When they ask "do we need this?", give a straight recommendation and the reason.
+Expect several rounds. Change `profile.json` and rebuild. When they want something the kit cannot do (a new block, a different arrangement, a custom visual), build it for them: copy the generator into their project and extend it, or add a block there. The kit is a starting point and should not limit the design. When they ask "do we need this?", give a straight recommendation and the reason. When they ask whether the page reflects them, assess it against what they told you, including what is only claimed and not shown, and revise your own earlier advice if it works against their story.
+
+After changing order or content, reread the page from top to bottom: menu order must match section order, and labels, cards and the ending must still agree with each other.
 
 ## 7. Publish only when asked
 

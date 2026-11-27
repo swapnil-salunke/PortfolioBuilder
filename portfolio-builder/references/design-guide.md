@@ -18,3 +18,8 @@ Try the other theme once and read the console. Reload before judging entrance ef
 - When matching a banner or brand, borrow its energy (light, shape, movement) as well as its colours.
 - If it feels flat, add contrast, scale or one meaningful motion. If it feels busy, drop `motion` to `calm`, then remove tickers and art.
 - Keep reduced-motion support and readable content without JavaScript in any custom code.
+
+## After content changes
+- Menu order matches section order, and the current section highlights as you scroll.
+- Search the visible text for wording the change made stale ("now", "current", old dates, old labels), including graphics and small cards.
+- Titles with arrows or several parts wrap cleanly in narrow timeline columns.

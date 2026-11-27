@@ -16,6 +16,25 @@
 
 Three to seven blocks is usually enough. Any block can appear more than once (only one `work` slider), and `type` is only the mechanism: the title, label and order make it theirs.
 
+## Check the story
+Strongest evidence is a starting point, not the final order. Read the section titles in sequence and ask:
+
+- Does the order say what this person would say about themselves, for example: what I achieved, how I did it, what I know, how I'm growing, what I want next?
+- Is anything central to their persona buried, or placed far from the thing that supports it? Learning reads better next to what it led them to make or explore.
+- Which parts of the persona are only **stated** (a label or a claim) and not **shown**?
+
+There is no standard order. Say what the proposed one gains and what it pushes down.
+
+## Show learning, change or growth with an example
+Use this when curiosity, a career change or growth is part of who they are. Ask for one real episode and shape it in their words:
+
+1. **Starting point:** what their view or experience was.
+2. **Gap:** what they did not know or could not see.
+3. **Doing:** what they are actually doing about it.
+4. **Why:** what they want to understand or be able to do.
+
+Lead with the why. The method (a course, books, practice) matters only if it adds something. If they have not applied it yet, stop where the story really is; don't invent an outcome. A `text` block can carry it; a `work` item with a short diagram suits it when there is a clear before and after. Skip this when learning isn't part of their story.
+
 ## Hero
 | Layout | Suits |
 |---|---|
