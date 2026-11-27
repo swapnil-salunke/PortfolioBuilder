@@ -1,0 +1,16 @@
+{
+ "person": {"name": "Kiran Bose", "role": "Staff backend engineer"},
+ "design": {"hero": "split", "art": "particles", "fonts": "tech", "motion": "lively", "corners": "sharp"},
+ "theme": {"primary": "#35d07f", "accent": "#b58cff", "mode": "dark"},
+ "hero": {"badge": "Distributed systems", "headline": "Systems that stay [[up]] when things go {{wrong.}}", "summary": "I design payment services and help teams run them calmly. Ten years on backends, the last four on reliability.", "rotating": {"label": "Digging into", "items": ["Rust", "Consensus", "Cost tuning"]}, "buttons": [{"label": "Email me", "url": "mailto:kiran@example.com"}, {"label": "Code", "url": "https://example.com/code"}], "tags": ["10 years", "Payments"]},
+ "sections": [
+  {"type": "ticker", "rows": [["Go", "Rust", "Postgres", "Kafka", "gRPC", "Kubernetes"]]},
+  {"type": "stats", "nav": "Impact", "title": "What changed", "cards": [{"title": "Reliability", "stats": [{"value": "99.99%", "label": "availability last year"}, {"value": "60%", "label": "fewer pages"}]}, {"title": "Cost", "stats": [{"value": "35%", "label": "lower infrastructure spend"}]}]},
+  {"type": "work", "variant": "slider", "nav": "Systems", "title": "Selected systems", "items": [
+   {"name": "Ledger service", "tag": "Go", "description": "An append-only ledger with idempotent writes.", "diagram_is_sequence": true, "diagram": [{"label": "Accept", "detail": "Validate the request"}, {"label": "Record", "detail": "Append once"}, {"label": "Publish", "detail": "Emit the event"}]},
+   {"name": "Replay tool", "tag": "Rust", "description": "Replays production traffic against a staging copy.", "diagram": [{"label": "Capture", "detail": "Sample traffic"}, {"label": "Compare", "detail": "Diff the results"}]}]},
+  {"type": "skills", "variant": "tee", "nav": "Depth", "title": "Narrow and deep, plus the neighbours", "breadth": [{"name": "Cloud", "level": "Use at work", "evidence": "Run our clusters."}, {"name": "Frontend", "level": "Can help", "evidence": "Internal dashboards."}, {"name": "ML serving", "level": "Learning", "evidence": "Side project."}], "depth": {"name": "Distributed systems", "groups": [{"title": "Data", "skills": ["Postgres", "Kafka"]}, {"title": "Operations", "skills": ["SLOs", "Incident review"]}], "stats": [{"value": "10", "label": "years on backends"}]}},
+  {"type": "steps", "nav": "Incidents", "title": "How I handle an incident", "items": [{"title": "Stabilise", "text": "Stop the harm first."}, {"title": "Explain", "text": "Write what happened without blame."}, {"title": "Prevent", "text": "Fix the class of fault."}]}
+ ],
+ "contact": {"title": "Have a system that keeps paging you?", "buttons": [{"label": "Email me", "url": "mailto:kiran@example.com"}]}
+}

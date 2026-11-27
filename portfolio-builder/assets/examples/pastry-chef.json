@@ -1,0 +1,20 @@
+{
+ "person": {"name": "Nadia Roux", "role": "Pastry chef"},
+ "design": {"hero": "centered", "art": "rings", "fonts": "editorial", "motion": "calm", "corners": "soft"},
+ "theme": {"primary": "#a8325a", "accent": "#c78a2c", "mode": "light"},
+ "hero": {"badge": "Open to head pastry roles", "headline": "Desserts that taste of [[one season.]]", "summary": "I design dessert menus around what local growers have that week. Nine years in restaurant kitchens, the last three running a pastry section.", "buttons": [{"label": "Ask about a tasting", "url": "mailto:hello@example.com"}]},
+ "sections": [
+  {"type": "text", "nav": "Approach", "title": "Start with the fruit", "paragraphs": ["The menu begins at the market. I taste first, then decide what the fruit needs, which is often less than I planned."]},
+  {"type": "work", "variant": "grid", "nav": "Menus", "title": "Recent menus", "items": [
+   {"name": "Late summer", "tag": "Restaurant menu", "description": "Five courses built on stone fruit and herbs."},
+   {"name": "Winter citrus", "tag": "Pop-up", "description": "A one-weekend menu with a single grower."},
+   {"name": "Bread and butter", "tag": "Brunch", "description": "Laminated doughs and cultured butter."}]},
+  {"type": "skills", "variant": "pillars", "nav": "Craft", "title": "What I bring to a kitchen", "groups": [
+   {"title": "Technique", "skills": ["Lamination", "Sugar work", "Fermentation"]},
+   {"title": "Menu", "skills": ["Seasonal planning", "Costing"]},
+   {"title": "Section", "skills": ["Training juniors", "Prep systems"]}]},
+  {"type": "quotes", "title": "From people I have cooked with", "items": [{"quote": "Sample quote for layout only. Replace with a real one.", "by": "Fictional head chef"}]},
+  {"type": "timeline", "nav": "Kitchens", "title": "Where I have cooked", "items": [{"when": "2023 – now", "title": "Pastry sous chef", "text": "Example Table."}, {"when": "2019 – 2023", "title": "Chef de partie", "text": "Example House."}, {"when": "2017 – 2019", "title": "Commis", "text": "Example Bakery."}]}
+ ],
+ "contact": {"title": "Looking for a pastry lead?", "email": "hello@example.com"}
+}

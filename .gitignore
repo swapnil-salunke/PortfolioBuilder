@@ -1,0 +1,9 @@
+# A user's own details and generated site: keep them out of this shared repo
+/profile.json
+/photo.*
+/my-portfolio/
+/site/
+
+.DS_Store
+__pycache__/
+*.pyc

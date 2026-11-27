@@ -1,0 +1,75 @@
+---
+name: portfolio-builder
+description: Design and build a highly dynamic, single-file portfolio website shaped around one particular person - their own structure, sections, layout, type, colours and motion - from their answers, resume, LinkedIn text, GitHub, work samples or banner image. Works for any field (engineers, designers, chefs, researchers, teachers, artists, managers, students). Use this whenever someone wants a portfolio, personal website, profile page, online resume or personal-brand site, wants an existing portfolio to feel more alive or more like them, shares another portfolio as inspiration, or says "make me a site like this" - even if they never say "portfolio". Not for company websites or product landing pages.
+---
+
+# Portfolio builder
+
+Two people should never get the same site with the words swapped. **Design the page for this person first, then build it.** The bundled generator is a kit of parts (hero layouts, art motifs, section blocks), not a page. It has no default sections, headings, colours or style, so every one of those is a decision you make and can explain.
+
+```
+their material -> persona -> design brief -> profile.json -> scripts/build.py -> site/index.html
+```
+
+## 1. Understand the person
+
+Read everything they give you first (resume, profile text, repositories, existing site, banner, work samples), then ask only what it cannot answer. `references/intake.md` has the questions. The ones that decide the design:
+
+- Who should this win over, and what do those people need to see to say yes?
+- What is the most convincing thing they have: results, work you can look at, a specialism, a way of thinking, other people's words, or a career path?
+- How should it feel? Words, a banner or brand, or sites they like.
+- What should a visitor remember that a resume would not say?
+
+Use their meaning and voice. If they share a portfolio as inspiration, study its structure and motion without copying text, claims, code or images.
+
+## 2. Write a design brief, and agree it
+
+Read `references/composition.md`. Then show the person a short brief before building:
+
+- **Story:** one sentence on what the page should make a visitor believe.
+- **Order:** the sections, strongest evidence first, with one line on why each is there.
+- **Look:** hero layout, art motif, type, motion, corners, colours, and why they suit this person.
+- **Left out:** blocks you chose not to use.
+
+This is where a wrong direction is cheap to fix. If they cannot say what they want, build two or three versions that differ in **structure**, not only colour, and let them compare.
+
+Don't reach for a block because it exists. A T-shape suits someone with one clear specialism plus real breadth; a hobby section belongs only when they raise it or it supports the story; headings come from their world ("Recent menus", "Studies"), never from another person's page.
+
+## 3. Keep every claim true
+
+People will question this page in interviews. One inflated line costs more than a missing one.
+
+- Use only what the person said or a source shows. No invented metrics, titles, skills, quotes or habits. Placeholder quotes must never ship.
+- Open every repository or work sample you describe. A name and one-line description are not evidence; if it holds only a README, say so and suggest dropping it.
+- Forks are not their work. Employer or private work needs their OK to describe (`"private": true`). Client names, photos of other people and testimonials need permission too.
+- Skill levels must be honest and in words that fit the field.
+- Keep official job titles unless they choose otherwise; mention once that recruiters may compare.
+- Tell them which wording is yours so they can check it.
+
+## 4. Compose the profile
+
+Create `profile.json` from the brief, using `references/profile-schema.md`. `assets/examples/` holds three fictional people with deliberately different structures. Use them to learn the format; **do not pick the closest one and swap the words**, which recreates the sameness this skill exists to avoid.
+
+- Headline: a specific idea only this person could say, with one or two accented words.
+- Summary: under 70 words, no outbound links, so readers reach the evidence before leaving.
+- Badge, role line, headline and summary sit together, so each should add something. For someone changing field it is easy to say so three times.
+- Footer: an invitation, buttons, copyright. Before publishing an email, say it will be public and offer a separate one. No phone or home address unprompted.
+- A short page with real material beats a long one with filler.
+
+**Colours** come from their banner, brand or taste (`theme.primary`, `theme.accent`). Text colours are adjusted for legibility. Colours judged by eye from an image are approximate; say so.
+
+## 5. Build and look
+
+```bash
+python3 <this-skill>/scripts/build.py profile.json --out site/index.html
+```
+
+Relay each `check:` line. Preview in a real browser (`python3 -m http.server --directory site`) and look at it; a successful build says nothing about layout. Follow the checks in `references/design-guide.md`. Then ask: would this page still make sense with someone else's name on it? If yes, it is not specific enough yet.
+
+## 6. Tune with them
+
+Expect several rounds. Change `profile.json` and rebuild. When they want something the kit cannot do (a new block, a different arrangement, a custom visual), build it for them: copy the generator into their project and extend it, or add a block there. The kit is a starting point and should not limit the design. When they ask "do we need this?", give a straight recommendation and the reason.
+
+## 7. Publish only when asked
+
+Building and previewing stay local. Committing, pushing or deploying puts their name, photo and contact details online, so wait for a clear yes to publishing.

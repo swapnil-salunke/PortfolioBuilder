@@ -1,0 +1,15 @@
+{
+ "person": {"name": "Tomas Eriksen", "role": "User researcher"},
+ "design": {"hero": "type", "art": "waves", "fonts": "friendly", "motion": "calm", "corners": "round"},
+ "theme": {"primary": "#0f8a7e", "accent": "#e2603f", "mode": "light"},
+ "hero": {"headline": "I find out [[why]] before teams build {{what.}}", "summary": "Researcher working with health and public-service teams. I turn interviews and field notes into decisions a team can act on.", "buttons": [{"label": "Get in touch", "url": "https://example.com/contact"}, {"label": "Read a case study", "url": "https://example.com/case"}], "tags": ["Mixed methods", "Health and public services"]},
+ "sections": [
+  {"type": "work", "variant": "list", "nav": "Studies", "title": "Three questions I helped answer", "items": [
+   {"name": "Why were forms abandoned?", "tag": "Public service", "private": true, "description": "Interviews and session review traced drop-off to one unclear eligibility step.", "diagram_is_sequence": true, "diagram": [{"label": "Listen", "detail": "Interviews"}, {"label": "Observe", "detail": "Session review"}, {"label": "Change", "detail": "Rewrote the step"}]},
+   {"name": "What do night staff need?", "tag": "Health", "description": "Shadowing night shifts changed what the team planned to build first."}]},
+  {"type": "skills", "variant": "levels", "nav": "Methods", "title": "Methods, and how well I know them", "items": [{"name": "Interviews", "level": "Daily", "evidence": "The core of most studies."}, {"name": "Diary studies", "level": "Often", "evidence": "For behaviour over weeks."}, {"name": "Statistics", "level": "Learning", "evidence": "Taking a course now."}]},
+  {"type": "cards", "variant": "list", "nav": "Principles", "title": "How I like to work", "items": [{"title": "Bring the team along", "text": "Engineers join at least one session."}, {"title": "Say what we do not know", "text": "Every readout lists open questions."}]},
+  {"type": "timeline", "title": "Experience", "items": [{"when": "2021 – now", "title": "Senior researcher", "text": "Example Health."}, {"when": "2018 – 2021", "title": "Researcher", "text": "Example Civic."}]}
+ ],
+ "contact": {"title": "Not sure what your users need?", "buttons": [{"label": "Start a conversation", "url": "https://example.com/contact"}]}
+}
