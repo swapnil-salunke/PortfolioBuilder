@@ -10,6 +10,36 @@ You share what you have (a resume, your profile text, GitHub, photos, a banner y
 - **Honest by design.** The instructions tell Claude not to invent metrics, skills or quotes, to check repositories before describing them, and to get your OK before describing private work.
 - **One file out.** No framework and no install step for the website. It has light and dark themes, adapts to phones and respects reduced-motion settings.
 
+## Three people, three sites
+
+Each was built from one profile file by the same kit. **All three people, and everything about them, are fictional.** The initials stand in for a photo.
+
+### Pastry chef
+
+Warm and calm. A centred hero with gentle rings, serif type and a light theme. Leads with approach and menus, then craft, a quote (placeholder text) and kitchens.
+
+![Top of the pastry chef sample site](docs/screenshots/pastry-chef.png)
+
+[Built page](examples/pastry-chef/index.html) · [Profile that made it](portfolio-builder/assets/examples/pastry-chef.json)
+
+### User researcher
+
+How they think. A large headline over flowing waves, with no photo area. Worked studies, an honest list of methods, working principles and experience.
+
+![Top of the user researcher sample site](docs/screenshots/user-researcher.png)
+
+[Built page](examples/user-researcher/index.html) · [Profile that made it](portfolio-builder/assets/examples/user-researcher.json)
+
+### Backend engineer
+
+Lively and technical. A dark theme with particles and sharp corners. Results first, then sliding system projects, a T-shaped skills map and incident steps.
+
+![Top of the backend engineer sample site](docs/screenshots/backend-engineer.png)
+
+[Built page](examples/backend-engineer/index.html) · [Profile that made it](portfolio-builder/assets/examples/backend-engineer.json)
+
+GitHub shows the built pages as code. To see them move, clone the repo and open any `examples/*/index.html` in your browser.
+
 ## Get started
 
 ### Claude Code
@@ -56,7 +86,7 @@ Open `my-portfolio/index.html` in a browser. Every field is described in [profil
 | Motion and corners | lively, calm, none; round, soft, sharp |
 | Sections | results, skills (T-shape, pillars or levels), work (slider, grid or list), gallery, timeline, steps, cards, quotes, text, video or audio, scrolling tags |
 
-The three [examples](portfolio-builder/assets/examples) are **fictional people**. They show the format; they are not templates to copy.
+The examples show the format. They are not templates to copy: your site should be designed around you.
 
 ## What's in the repo
 
@@ -66,6 +96,8 @@ portfolio-builder/
   references/     interview questions, design composition, field reference, layout checks
   scripts/        build.py, which turns profile.json into index.html
   assets/         styles, animation script and examples
+examples/         the three built sample sites
+docs/             screenshots used on this page
 dist/             the packaged skill
 ```
 
@@ -87,6 +119,12 @@ After editing anything in `portfolio-builder/`, rebuild the packaged file so the
 
 ```bash
 rm -f dist/portfolio-builder.skill && zip -rq dist/portfolio-builder.skill portfolio-builder -x '*/__pycache__/*' '*.DS_Store'
+```
+
+After changing the skill or an example profile, rebuild the matching sample too:
+
+```bash
+for n in pastry-chef user-researcher backend-engineer; do python3 portfolio-builder/scripts/build.py portfolio-builder/assets/examples/$n.json --out examples/$n/index.html; done
 ```
 
 ## License
