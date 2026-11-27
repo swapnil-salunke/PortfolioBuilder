@@ -12,6 +12,8 @@ You share what you have (a resume, your profile text, GitHub, photos, a banner y
 
 ## Three people, three sites
 
+**[See all three live](https://swapnil-salunke.github.io/ProtfolioBuilder/)**
+
 Each was built from one profile file by the same kit. **All three people, and everything about them, are fictional.** The initials stand in for a photo.
 
 ### Pastry chef
@@ -20,7 +22,7 @@ Warm and calm. A centred hero with gentle rings, serif type and a light theme. L
 
 ![Top of the pastry chef sample site](docs/screenshots/pastry-chef.png)
 
-[Built page](examples/pastry-chef/index.html) · [Profile that made it](portfolio-builder/assets/examples/pastry-chef.json)
+[Open live](https://swapnil-salunke.github.io/ProtfolioBuilder/examples/pastry-chef/) · [Built page](examples/pastry-chef/index.html) · [Profile that made it](portfolio-builder/assets/examples/pastry-chef.json)
 
 ### User researcher
 
@@ -28,7 +30,7 @@ How they think. A large headline over flowing waves, with no photo area. Worked 
 
 ![Top of the user researcher sample site](docs/screenshots/user-researcher.png)
 
-[Built page](examples/user-researcher/index.html) · [Profile that made it](portfolio-builder/assets/examples/user-researcher.json)
+[Open live](https://swapnil-salunke.github.io/ProtfolioBuilder/examples/user-researcher/) · [Built page](examples/user-researcher/index.html) · [Profile that made it](portfolio-builder/assets/examples/user-researcher.json)
 
 ### Backend engineer
 
@@ -36,9 +38,7 @@ Lively and technical. A dark theme with particles and sharp corners. Results fir
 
 ![Top of the backend engineer sample site](docs/screenshots/backend-engineer.png)
 
-[Built page](examples/backend-engineer/index.html) · [Profile that made it](portfolio-builder/assets/examples/backend-engineer.json)
-
-GitHub shows the built pages as code. To see them move, clone the repo and open any `examples/*/index.html` in your browser.
+[Open live](https://swapnil-salunke.github.io/ProtfolioBuilder/examples/backend-engineer/) · [Built page](examples/backend-engineer/index.html) · [Profile that made it](portfolio-builder/assets/examples/backend-engineer.json)
 
 ## Get started
 
@@ -97,7 +97,8 @@ portfolio-builder/
   scripts/        build.py, which turns profile.json into index.html
   assets/         styles, animation script and examples
 examples/         the three built sample sites
-docs/             screenshots used on this page
+docs/             screenshots and the sample rebuild script
+index.html        landing page for the live samples
 dist/             the packaged skill
 ```
 
@@ -124,7 +125,7 @@ rm -f dist/portfolio-builder.skill && zip -rq dist/portfolio-builder.skill portf
 After changing the skill or an example profile, rebuild the matching sample too:
 
 ```bash
-for n in pastry-chef user-researcher backend-engineer; do python3 portfolio-builder/scripts/build.py portfolio-builder/assets/examples/$n.json --out examples/$n/index.html; done
+python3 docs/build_examples.py
 ```
 
 ## License

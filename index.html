@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio Builder samples</title>
+<meta name="description" content="Three sample sites, for three fictional people, built by the Portfolio Builder Claude skill.">
+<style>
+:root { color-scheme: light dark; --bg:#f6f7fb; --card:#fff; --ink:#141a2e; --muted:#4d566f; --rule:#dde1ee; --link:#1d4fd8; }
+@media (prefers-color-scheme: dark) { :root { --bg:#0c1020; --card:#161c33; --ink:#eef1fb; --muted:#aab3d0; --rule:#29315a; --link:#93b4ff; } }
+* { box-sizing: border-box; } body { margin: 0; padding: 48px 20px 64px; background: var(--bg); color: var(--ink); font: 16px/1.6 system-ui, sans-serif; }
+main { max-width: 1040px; margin: 0 auto; } h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.1; margin: 0 0 12px; } p { color: var(--muted); max-width: 64ch; } a { color: var(--link); }
+ul { list-style: none; padding: 0; margin: 32px 0; display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+li a { display: block; height: 100%; overflow: hidden; border: 1px solid var(--rule); border-radius: 14px; background: var(--card); text-decoration: none; color: var(--ink); }
+li a:hover, li a:focus-visible { border-color: var(--link); } img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; }
+li div { padding: 16px 18px; } li p { margin: 4px 0 0; font-size: .95rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Three people, three sites</h1>
+<p>Each sample was built from one profile file by the Portfolio Builder Claude skill. All three people, and everything about them, are fictional.</p>
+<ul>
+<li><a href="examples/pastry-chef/"><img src="docs/screenshots/pastry-chef.png" alt="" width="1280" height="800"><div><b>Pastry chef</b><p>Warm and calm: a centred hero, gentle rings and serif type.</p></div></a></li>
+<li><a href="examples/user-researcher/"><img src="docs/screenshots/user-researcher.png" alt="" width="1280" height="800"><div><b>User researcher</b><p>A large headline over flowing waves, then worked studies.</p></div></a></li>
+<li><a href="examples/backend-engineer/"><img src="docs/screenshots/backend-engineer.png" alt="" width="1280" height="800"><div><b>Backend engineer</b><p>Dark and lively: particles, results and sliding system projects.</p></div></a></li>
+</ul>
+<p><a href="https://github.com/swapnil-salunke/ProtfolioBuilder">Get the skill and build your own</a></p>
+</main>
+</body>
+</html>
